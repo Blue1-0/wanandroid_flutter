@@ -12,7 +12,7 @@ class LoginPage extends GetView<LoginController> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("loginTitle".tr)),
+      appBar: AppBar(title: Text("loginTitle".tr),centerTitle: true),
       body: Container(
         padding: EdgeInsets.symmetric(vertical: 15.h, horizontal: 20.w),
         child: Column(
@@ -57,7 +57,7 @@ class LoginPage extends GetView<LoginController> {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                     color: Colors.blue,
-                    borderRadius: BorderRadius.circular(8.r)),
+                    borderRadius: BorderRadius.circular(30.r)),
                 child: Text(
                   "登录",
                   style: TextStyle(fontSize: 16.sp, color: Colors.white),
@@ -82,7 +82,7 @@ class LoginPage extends GetView<LoginController> {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     Obx(() => Text(
-                      "version: ${controller.appVersion}\nauthor: aceWen",
+                      "version: ${controller.appVersion}\nauthor: wzg",
                       style: TextStyle(color: Colors.grey[500], fontSize: 18.sp),
                     ))
                   ],
