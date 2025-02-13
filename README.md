@@ -6,6 +6,16 @@
 
 Email &nbsp;&nbsp;: 718603390@qq.com
 
+### 部分图片展示
+<table>
+  <tr>
+    <td><img src="pic_1.jpg" alt="Image 1" width="200"/></td>
+    <td><img src="pic_2.jpg" alt="Image 2" width="200"/></td>
+    <td><img src="pic_3.jpg" alt="Image 3" width="200"/></td>
+    <td><img src="pic_4.jpg" alt="Image 4" width="200"/></td>
+  </tr>
+</table>
+
 ## app下载二维码
 
 ![img.png](img.png)
